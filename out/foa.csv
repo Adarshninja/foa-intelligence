@@ -1,0 +1,16 @@
+foa_id,title,agency,open_date,close_date,eligibility,description,award_range,source_url,rule_tags,semantic_tags
+35079204,Part 1. Overview Information,NIH,N/A,N/A,Not extracted,"EXPIRED National Institutes of Health (NIH)   NATIONAL INSTITUTES OF HEALTH (NIH)
+	National Heart, Lung, and Blood Institute (NHLBI)
+	
+National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)
+	
+National Institute of Dental and Craniofacial Research (NIDCR)
+	
+National Institute on Drug Abuse (NIDA)
+	
+National Institute of Environmental Health Sciences (NIEHS)
+	
+National Institute of General Medical Sciences (NIGMS)
+	
+ National Heart, Lung, and Blood Institute (NHLBI)
+	",Not extracted,https://grants.nih.gov/grants/guide/pa-files/PA-23-263.html,"['Healthcare', 'Climate']",['Healthcare']
